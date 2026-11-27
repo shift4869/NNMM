@@ -143,7 +143,7 @@ class MylistInfoDBController(DBControllerBase):
                     p.username = r.username
                     p.status = r.status
                     p.uploaded_at = r.uploaded_at
-                    p.registered_at = r.registered_at
+                    # p.registered_at = r.registered_at
                     p.video_url = r.video_url
                     p.mylist_url = r.mylist_url
                     p.created_at = r.created_at
